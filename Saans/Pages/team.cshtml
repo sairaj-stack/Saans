@@ -1,0 +1,458 @@
+﻿@page
+@model Saans.Pages.teamModel
+@{
+    ViewData["Title"] = "Our Team";
+}
+
+<style>
+
+    :root {
+        --ink: #0B1D33;
+        --ink2: #122A49;
+        --gold: #C9A227;
+        --paper: #F3EEE3;
+    }
+
+    body {
+        background: var(--paper);
+    }
+
+    /* HERO */
+
+    .team-hero {
+        background: linear-gradient(180deg,var(--ink),var(--ink2));
+        color: white;
+        padding: 120px 0;
+        text-align: center;
+    }
+
+        .team-hero h1 {
+            font-size: 55px;
+            font-weight: 700;
+        }
+
+        .team-hero p {
+            max-width: 750px;
+            margin: auto;
+            margin-top: 20px;
+            color: #ddd;
+            line-height: 1.9;
+            font-size: 18px;
+        }
+
+    /* TEAM */
+
+    .team-section {
+        padding: 100px 0;
+    }
+
+    .team-card {
+        background: white;
+        text-align: center;
+        border: 1px solid rgba(0,0,0,.08);
+        transition: .35s;
+        overflow: hidden;
+        height: 100%;
+    }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,.12);
+        }
+
+    .team-image {
+        height: 320px;
+        overflow: hidden;
+    }
+
+        .team-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .4s;
+        }
+
+    .team-card:hover img {
+        transform: scale(1.08);
+    }
+
+    .team-content {
+        padding: 35px;
+    }
+
+        .team-content h3 {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+    .team-role {
+        color: var(--gold);
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    .team-content p {
+        color: #666;
+        line-height: 1.8;
+    }
+
+    .social {
+        margin-top: 25px;
+    }
+
+        .social a {
+            width: 45px;
+            height: 45px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f4f4;
+            color: var(--ink);
+            margin: 5px;
+            border-radius: 50%;
+            transition: .3s;
+            text-decoration: none;
+        }
+
+            .social a:hover {
+                background: var(--gold);
+                color: white;
+            }
+
+    /* WHY TEAM */
+
+    .team-info {
+        background: white;
+        padding: 90px 0;
+    }
+
+    .value-box {
+        text-align: center;
+        padding: 40px;
+    }
+
+        .value-box i {
+            font-size: 50px;
+            color: var(--gold);
+        }
+
+        .value-box h4 {
+            margin-top: 20px;
+            color: var(--ink);
+        }
+
+        .value-box p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+    /* CTA */
+
+    .cta {
+        padding: 100px 0;
+        text-align: center;
+    }
+
+    .gold-btn {
+        display: inline-block;
+        margin-top: 30px;
+        background: var(--gold);
+        color: #111;
+        padding: 15px 40px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: .3s;
+    }
+
+        .gold-btn:hover {
+            background: #E4C766;
+            transform: translateY(-3px);
+        }
+
+</style>
+
+<!-- HERO -->
+
+<section class="team-hero">
+
+    <div class="container">
+
+        <h1>Meet Our Team</h1>
+
+        <p>
+
+            Behind every successful registration is a dedicated team of compliance
+            professionals committed to accuracy, transparency and exceptional client
+            service.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- TEAM -->
+
+<section class="team-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- MEMBER -->
+
+            <div class="col-lg-4">
+
+                <div class="team-card">
+
+                    <div class="team-image">
+
+                        <img src="~/images/team/founder.jpg">
+
+                    </div>
+
+                    <div class="team-content">
+
+                        <h3>Rajesh Sharma</h3>
+
+                        <div class="team-role">
+
+                            Founder & Compliance Director
+
+                        </div>
+
+                        <p>
+
+                            With over 10 years of experience in statutory registrations,
+                            labour law compliance and licensing, Rajesh leads Saans Consultancy
+                            with a commitment to delivering trusted compliance solutions.
+
+                        </p>
+
+                        <div class="social">
+
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+
+                            <a href="#"><i class="bi bi-envelope-fill"></i></a>
+
+                            <a href="#"><i class="bi bi-telephone-fill"></i></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MEMBER -->
+
+            <div class="col-lg-4">
+
+                <div class="team-card">
+
+                    <div class="team-image">
+
+                        <img src="~/images/team/legal.jpg">
+
+                    </div>
+
+                    <div class="team-content">
+
+                        <h3>Priya Mehta</h3>
+
+                        <div class="team-role">
+
+                            Legal Compliance Expert
+
+                        </div>
+
+                        <p>
+
+                            Specialized in PSARA licensing, labour documentation and statutory
+                            compliance for security agencies and manpower companies.
+
+                        </p>
+
+                        <div class="social">
+
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+
+                            <a href="#"><i class="bi bi-envelope-fill"></i></a>
+
+                            <a href="#"><i class="bi bi-telephone-fill"></i></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MEMBER -->
+
+            <div class="col-lg-4">
+
+                <div class="team-card">
+
+                    <div class="team-image">
+
+                        <img src="~/images/team/support.jpg">
+
+                    </div>
+
+                    <div class="team-content">
+
+                        <h3>Amit Verma</h3>
+
+                        <div class="team-role">
+
+                            Client Relationship Manager
+
+                        </div>
+
+                        <p>
+
+                            Ensuring every client receives timely updates,
+                            professional guidance and complete support throughout the registration process.
+
+                        </p>
+
+                        <div class="social">
+
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+
+                            <a href="#"><i class="bi bi-envelope-fill"></i></a>
+
+                            <a href="#"><i class="bi bi-telephone-fill"></i></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY OUR TEAM -->
+
+<section class="team-info">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">
+
+                Why Our Team Stands Apart
+
+            </h2>
+
+            <p class="text-muted">
+
+                Our professionals combine legal expertise, industry experience,
+                and personalized support to ensure every client receives the highest
+                level of service.
+
+            </p>
+
+        </div>
+
+        <div class="row">
+
+            <div class="col-lg-4">
+
+                <div class="value-box">
+
+                    <i class="bi bi-award-fill"></i>
+
+                    <h4>Experienced Professionals</h4>
+
+                    <p>
+
+                        Decades of combined experience in business registrations and compliance.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="value-box">
+
+                    <i class="bi bi-shield-check"></i>
+
+                    <h4>Trusted Advisors</h4>
+
+                    <p>
+
+                        Reliable consultation with complete transparency throughout the process.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="value-box">
+
+                    <i class="bi bi-people-fill"></i>
+
+                    <h4>Customer First</h4>
+
+                    <p>
+
+                        Dedicated support ensuring quick responses and successful registrations.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2 class="fw-bold">
+
+            Let's Build Your Business Together
+
+        </h2>
+
+        <p class="text-muted fs-5">
+
+            Our team is ready to assist you with registrations,
+            licenses and complete statutory compliance.
+
+        </p>
+
+        <a href="/Contact" class="gold-btn">
+
+            Meet Our Experts
+
+        </a>
+
+    </div>
+
+</section>

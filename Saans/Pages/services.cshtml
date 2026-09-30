@@ -1,0 +1,380 @@
+﻿@page
+@model Saans.Pages.servicesModel
+@{
+    ViewData["Title"] = "Our Services";
+}
+
+<style>
+    :root {
+        --ink: #0B1D33;
+        --ink2: #122A49;
+        --gold: #C9A227;
+        --gold-light: #E4C766;
+        --paper: #F3EEE3;
+        --line: rgba(11,29,51,.12);
+    }
+
+    body {
+        background: var(--paper);
+    }
+
+    .hero-service {
+        background: linear-gradient(180deg,var(--ink),var(--ink2));
+        color: #fff;
+        padding: 120px 0;
+        text-align: center;
+    }
+
+        .hero-service h1 {
+            font-size: 52px;
+            font-weight: 700;
+        }
+
+        .hero-service p {
+            max-width: 750px;
+            margin: 25px auto;
+            color: #ddd;
+            font-size: 18px;
+            line-height: 1.9;
+        }
+
+    .service-section {
+        padding: 100px 0;
+    }
+
+    .service-card {
+        background: #fff;
+        border: 1px solid var(--line);
+        padding: 40px;
+        height: 100%;
+        transition: .35s;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gold);
+            transform: scaleX(0);
+            transition: .35s;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,.12);
+        }
+
+    .icon-box {
+        width: 75px;
+        height: 75px;
+        background: rgba(201,162,39,.12);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: var(--gold);
+        font-size: 32px;
+        margin-bottom: 25px;
+    }
+
+    .service-card h3 {
+        color: var(--ink);
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+
+    .service-card p {
+        color: #666;
+        line-height: 1.8;
+    }
+
+    .service-card ul {
+        margin-top: 20px;
+        padding-left: 18px;
+    }
+
+    .service-card li {
+        margin-bottom: 10px;
+        color: #444;
+    }
+
+    .extra-services {
+        background: #fff;
+        padding: 90px 0;
+    }
+
+    .service-tag {
+        display: inline-block;
+        background: rgba(201,162,39,.12);
+        color: var(--ink);
+        padding: 12px 25px;
+        margin: 8px;
+        font-weight: 600;
+        border-radius: 30px;
+        transition: .3s;
+    }
+
+        .service-tag:hover {
+            background: var(--gold);
+            color: #111;
+        }
+
+    .cta {
+        padding: 90px 0;
+        text-align: center;
+    }
+
+    .gold-btn {
+        display: inline-block;
+        margin-top: 30px;
+        background: var(--gold);
+        color: #111;
+        padding: 15px 40px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: .3s;
+    }
+
+        .gold-btn:hover {
+            background: var(--gold-light);
+            transform: translateY(-3px);
+        }
+</style>
+
+<!-- HERO -->
+
+<section class="hero-service">
+
+    <div class="container">
+
+        <h1>Our Services</h1>
+
+        <p>
+
+            Complete statutory compliance and licensing solutions
+            designed to help businesses operate legally,
+            efficiently and confidently.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="service-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-6">
+
+                <div class="service-card">
+
+                    <div class="icon-box">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h3>PSARA License</h3>
+
+                    <p>
+                        Professional assistance for obtaining Private Security Agency Regulation Act licenses across India.
+                    </p>
+
+                    <ul>
+
+                        <li>New PSARA Registration</li>
+
+                        <li>Renewal Services</li>
+
+                        <li>Police Verification Assistance</li>
+
+                        <li>Documentation Support</li>
+
+                        <li>State-wise Licensing</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="service-card">
+
+                    <div class="icon-box">
+                        <i class="bi bi-receipt"></i>
+                    </div>
+
+                    <h3>GST Registration</h3>
+
+                    <p>
+
+                        Fast GST registration and compliance services for businesses of every size.
+
+                    </p>
+
+                    <ul>
+
+                        <li>GST Registration</li>
+
+                        <li>GST Return Filing</li>
+
+                        <li>GST Amendments</li>
+
+                        <li>GST Cancellation</li>
+
+                        <li>GST Consultation</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="service-card">
+
+                    <div class="icon-box">
+                        <i class="bi bi-people"></i>
+                    </div>
+
+                    <h3>PF & ESIC Registration</h3>
+
+                    <p>
+
+                        Ensure labour law compliance with complete PF and ESIC registration services.
+
+                    </p>
+
+                    <ul>
+
+                        <li>Employer Registration</li>
+
+                        <li>Employee Registration</li>
+
+                        <li>Monthly Filing</li>
+
+                        <li>Compliance Support</li>
+
+                        <li>Employer Code Generation</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="service-card">
+
+                    <div class="icon-box">
+                        <i class="bi bi-building"></i>
+                    </div>
+
+                    <h3>Shop & Establishment</h3>
+
+                    <p>
+
+                        Register your business under the Shop & Establishment Act with complete documentation.
+
+                    </p>
+
+                    <ul>
+
+                        <li>New Registration</li>
+
+                        <li>Renewal</li>
+
+                        <li>License Modification</li>
+
+                        <li>Department Follow-up</li>
+
+                        <li>Certificate Assistance</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EXTRA SERVICES -->
+
+<section class="extra-services">
+
+    <div class="container text-center">
+
+        <h2 class="mb-5 fw-bold">
+            Additional Compliance Services
+        </h2>
+
+        <span class="service-tag">MSME Registration</span>
+
+        <span class="service-tag">Company Registration</span>
+
+        <span class="service-tag">Trade License</span>
+
+        <span class="service-tag">ISO Certification</span>
+
+        <span class="service-tag">Professional Tax</span>
+
+        <span class="service-tag">Import Export Code</span>
+
+        <span class="service-tag">Labour License</span>
+
+        <span class="service-tag">FSSAI License</span>
+
+        <span class="service-tag">Digital Signature</span>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2 class="fw-bold mb-4">
+
+            Need Help With Business Compliance?
+
+        </h2>
+
+        <p class="text-muted fs-5">
+
+            Our experts are ready to assist you with registrations,
+            licenses and statutory compliance.
+
+        </p>
+
+        <a href="/Contact" class="gold-btn">
+
+            Get Free Consultation
+
+        </a>
+
+    </div>
+
+</section>

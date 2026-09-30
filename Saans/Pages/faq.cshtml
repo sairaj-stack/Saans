@@ -1,0 +1,417 @@
+﻿@page
+@model Saans.Pages.faqModel
+@{
+    ViewData["Title"] = "Frequently Asked Questions";
+}
+
+<style>
+
+    :root {
+        --ink: #0B1D33;
+        --ink2: #122A49;
+        --gold: #C9A227;
+        --paper: #F3EEE3;
+    }
+
+    body {
+        background: var(--paper);
+    }
+
+    .faq-hero {
+        background: linear-gradient(180deg,var(--ink),var(--ink2));
+        color: white;
+        padding: 120px 0;
+        text-align: center;
+    }
+
+        .faq-hero h1 {
+            font-size: 52px;
+            font-weight: 700;
+        }
+
+        .faq-hero p {
+            max-width: 700px;
+            margin: 20px auto;
+            color: #ddd;
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+    .faq-section {
+        padding: 100px 0;
+    }
+
+    .accordion-item {
+        border: none;
+        margin-bottom: 20px;
+        border-radius: 10px !important;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    }
+
+    .accordion-button {
+        background: white;
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 18px;
+        padding: 22px;
+    }
+
+        .accordion-button:not(.collapsed) {
+            background: var(--gold);
+            color: #111;
+            box-shadow: none;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+        }
+
+    .accordion-body {
+        padding: 25px;
+        color: #666;
+        line-height: 1.8;
+        background: white;
+    }
+
+    .help-box {
+        margin-top: 80px;
+        background: linear-gradient(180deg,var(--ink),var(--ink2));
+        color: white;
+        text-align: center;
+        padding: 70px;
+        border-radius: 10px;
+    }
+
+        .help-box h2 {
+            margin-bottom: 20px;
+        }
+
+        .help-box p {
+            color: #ddd;
+            max-width: 700px;
+            margin: auto;
+        }
+
+    .help-btn {
+        display: inline-block;
+        margin-top: 30px;
+        background: var(--gold);
+        color: #111;
+        text-decoration: none;
+        padding: 15px 40px;
+        font-weight: 600;
+        transition: .3s;
+    }
+
+        .help-btn:hover {
+            background: #E4C766;
+            transform: translateY(-3px);
+        }
+
+</style>
+
+<!-- HERO -->
+
+<section class="faq-hero">
+
+    <div class="container">
+
+        <h1>Frequently Asked Questions</h1>
+
+        <p>
+
+            Find answers to the most commonly asked questions about our compliance,
+            licensing and registration services.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section">
+
+    <div class="container">
+
+        <div class="accordion" id="faqAccordion">
+
+            <!-- FAQ 1 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq1">
+
+                        What is PSARA License?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq1"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        A PSARA License is mandatory for operating a private security agency in India.
+                        We assist with documentation, verification, application filing and approval.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 2 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+
+                        How long does PSARA registration take?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        The approval time generally ranges between 45 and 60 days,
+                        depending on the respective state's verification process.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 3 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+
+                        Do you provide GST Registration?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Yes. We provide GST Registration, Return Filing,
+                        GST Amendments and GST Cancellation services.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 4 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq4">
+
+                        Can startups avail your services?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq4"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Absolutely. We work with startups, MSMEs,
+                        private companies, contractors,
+                        security agencies and established enterprises.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 5 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq5">
+
+                        What documents are required?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq5"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        The required documents vary depending on the service.
+                        Our experts will provide a complete checklist after understanding your requirements.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 6 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq6">
+
+                        Do you offer consultation?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq6"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Yes. We offer an initial consultation to understand your business,
+                        explain the process and recommend the appropriate compliance solution.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 7 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq7">
+
+                        Do you provide services across India?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq7"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Yes. Our consultancy supports businesses in multiple states across India,
+                        subject to the applicable regulations for each service.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- FAQ 8 -->
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq8">
+
+                        How can I track my application?
+
+                    </button>
+
+                </h2>
+
+                <div id="faq8"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Our team provides regular updates throughout the application process and keeps you informed about every stage until completion.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CTA -->
+
+        <div class="help-box">
+
+            <h2>
+
+                Still Have Questions?
+
+            </h2>
+
+            <p>
+
+                Our compliance specialists are happy to answer your questions and guide you through the registration process.
+
+            </p>
+
+            <a href="/Contact" class="help-btn">
+
+                Contact Our Experts
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>

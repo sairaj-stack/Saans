@@ -1,0 +1,425 @@
+﻿@page
+@model Saans.Pages.aboutModel
+@{
+    ViewData["Title"] = "About Us";
+}
+
+<style>
+    :root {
+        --ink: #0B1D33;
+        --ink2: #122A49;
+        --paper: #F3EEE3;
+        --gold: #C9A227;
+        --gold-light: #E4C766;
+        --line: rgba(11,29,51,.12);
+    }
+
+    body {
+        background: var(--paper);
+    }
+
+    .hero-about {
+        background: linear-gradient(180deg,var(--ink),var(--ink2));
+        color: white;
+        padding: 130px 0;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero-about::before{
+        content:'';
+        position:absolute;
+        width:600px;
+        height:600px;
+        background:rgba(201,162,39,.08);
+        border-radius:50%;
+        top:-250px;
+        right:-200px;
+    }
+
+    .section-space{
+        padding:100px 0;
+    }
+
+    .eyebrow{
+        color:var(--gold);
+        text-transform:uppercase;
+        letter-spacing:3px;
+        font-size:13px;
+        font-weight:600;
+    }
+
+    .section-title{
+        font-size:48px;
+        font-weight:700;
+        color:white;
+        margin-top:15px;
+    }
+
+    .hero-text{
+        color:#ddd;
+        line-height:1.9;
+        font-size:18px;
+        margin-top:25px;
+    }
+
+    .gold-btn{
+        margin-top:35px;
+        display:inline-block;
+        background:var(--gold);
+        color:#111;
+        text-decoration:none;
+        padding:14px 35px;
+        font-weight:600;
+        transition:.3s;
+    }
+
+    .gold-btn:hover{
+        background:var(--gold-light);
+        transform:translateY(-3px); 
+    }
+
+    .about-image{
+        width:100%;
+        border:8px solid rgba(255,255,255,.08);
+        box-shadow:0 20px 40px rgba(0,0,0,.35);
+    }
+
+    .about-title{
+        color:var(--ink);
+        font-size:40px;
+        margin-bottom:25px;
+        font-weight:700;
+    }
+
+    .about-text{
+        color:#555;
+        line-height:2;
+        font-size:17px;
+    }
+
+    .feature-card{
+        background:white;
+        border:1px solid var(--line);
+        padding:40px;
+        height:100%;
+        transition:.35s;
+    }
+
+    .feature-card:hover{
+        transform:translateY(-10px);
+        box-shadow:0 20px 50px rgba(0,0,0,.12);
+        border-top:5px solid var(--gold);
+    }
+
+    .feature-icon{
+        width:70px;
+        height:70px;
+        background:rgba(201,162,39,.12);
+        color:var(--gold);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        font-size:30px;
+        border-radius:50%;
+        margin-bottom:25px;
+    }
+
+    .feature-card h4{
+        color:var(--ink);
+        margin-bottom:20px;
+        font-weight:700;
+    }
+
+    .stats{
+        background:var(--ink);
+        color:white;
+        padding:90px 0;
+    }
+
+    .counter{
+        font-size:55px;
+        color:var(--gold);
+        font-weight:bold;
+    }
+
+    .counter-title{
+        letter-spacing:2px;
+        text-transform:uppercase;
+        font-size:13px;
+        color:#ccc;
+    }
+
+    .cta-box{
+        background:white;
+        border:1px solid var(--line);
+        padding:70px;
+        text-align:center;
+        box-shadow:0 20px 40px rgba(0,0,0,.08);
+    }
+
+    .cta-box h2{
+        color:var(--ink);
+        font-weight:700;
+    }
+
+    .cta-box p{
+        margin:25px auto;
+        max-width:700px;
+        color:#666;
+        line-height:1.8;
+    }
+</style>
+
+<!-- HERO -->
+
+<section class="hero-about">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <div class="eyebrow">
+                    ABOUT SAANS CONSULTANCY
+                </div>
+
+                <h1 class="section-title">
+                    Your Trusted Compliance Partner
+                </h1>
+
+                <p class="hero-text">
+
+                    At Saans Consultancy, we simplify statutory compliance for businesses across India.
+                    From PSARA Licensing to GST Registration, PF, ESIC, and Shop & Establishment
+                    registrations, we ensure every application is professionally prepared,
+                    accurately filed, and successfully approved.
+
+                </p>
+
+                <a href="/Contact" class="gold-btn">
+                    Book Consultation
+                </a>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <img src="~/images/about-office.jpg"
+                     class="about-image"
+                     alt="About Us" />
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COMPANY -->
+
+<section class="section-space">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="~/images/company.jpg"
+                     class="img-fluid shadow">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2 class="about-title">
+                    Who We Are
+                </h2>
+
+                <p class="about-text">
+
+                    Saans Consultancy is a professional compliance consultancy helping
+                    businesses navigate government regulations with confidence.
+
+                    Our experienced consultants specialize in statutory registrations,
+                    labour law compliance, licensing, documentation, and legal advisory
+                    services.
+
+                    Whether you're a startup, security agency, contractor, or established
+                    enterprise, our mission is to eliminate paperwork stress while ensuring
+                    complete legal compliance.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MISSION -->
+
+<section class="section-space bg-white">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-bullseye"></i>
+                    </div>
+
+                    <h4>Our Mission</h4>
+
+                    <p>
+
+                        Deliver reliable compliance solutions with transparency,
+                        professionalism and exceptional customer service.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-eye"></i>
+                    </div>
+
+                    <h4>Our Vision</h4>
+
+                    <p>
+
+                        Become India's most trusted compliance consultancy through
+                        innovation, expertise and long-term client relationships.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-award"></i>
+                    </div>
+
+                    <h4>Our Values</h4>
+
+                    <p>
+
+                        Integrity, Commitment, Accuracy,
+                        Customer Satisfaction and Professional Excellence.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-3">
+
+                <div class="counter">650+</div>
+
+                <div class="counter-title">
+                    Registrations
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="counter">10+</div>
+
+                <div class="counter-title">
+                    Years Experience
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="counter">98%</div>
+
+                <div class="counter-title">
+                    Client Satisfaction
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="counter">11+</div>
+
+                <div class="counter-title">
+                    States Served
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="section-space">
+
+    <div class="container">
+
+        <div class="cta-box">
+
+            <h2>
+                Ready to Get Started?
+            </h2>
+
+            <p>
+
+                Let our compliance experts help you obtain the required licenses
+                and registrations quickly and efficiently.
+
+            </p>
+
+            <a href="/Contact" class="gold-btn">
+
+                Contact Us Today
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
