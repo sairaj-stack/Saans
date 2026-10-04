@@ -28,39 +28,43 @@
 
             <!-- LOGO -->
 
-            <a href="/" class="brand">
-
-                <svg viewBox="0 0 40 40" fill="none">
-                    <circle cx="20" cy="20" r="18" stroke="#C9A227" stroke-width="1.4" />
-                    <circle cx="20" cy="20" r="12.5" stroke="#C9A227" stroke-width="1" />
-                    <path d="M20 11 L23 18 L20 15 L17 18 Z" fill="#C9A227" />
-                    <path d="M13 24 L20 21 L27 24 L20 29 Z" fill="#C9A227" />
-                </svg>
-
-                <span>Saans Consultancy</span>
-
-            </a>
+           <!-- LOGO -->
+<a href="/" class="brand" aria-label="Saans Consulting - Home">
+    <img src="~/images/Logo.png"
+         asp-append-version="true"
+         alt="Saans Consulting"
+         class="brand-logo" />
+</a>
 
             <!-- DESKTOP MENU -->
 
             <nav class="navlinks">
 
-                <a href="/">Home</a>
+    <a href="/">Home</a>
 
-                <a href="/about">About</a>
+    <!-- ABOUT DROPDOWN -->
+    <div class="nav-dropdown">
+        <a href="/about" class="nav-dropdown-link">
+            About
+            <i class="bi bi-chevron-down"></i>
+        </a>
 
-                @* <a href="/license">Licenses</a> *@
+        <div class="nav-dropdown-menu">
+            <a href="/about">About Us</a>
+            <a href="/core-differences">Core Differences</a>
+            <a href="/core-process">Core Process</a>
+        </div>
+    </div>
 
-                <a href="/services">Services</a>
+    <a href="/services">Services</a>
 
-                <a href="/team">Team</a>
+    <a href="/team">Team</a>
 
-                <a href="/faq">FAQ</a>
+    <a href="/faq">FAQ</a>
 
-                <a href="/contact">Contact</a>
+    <a href="/contact">Contact</a>
 
-            </nav>
-
+</nav>
             <!-- RIGHT SIDE -->
 
             <div class="nav-actions">
@@ -137,17 +141,24 @@
 
     <aside class="side-menu" id="sideMenu" aria-label="Mobile navigation" inert>
 
-        <div class="side-top">
+       <div class="side-top">
 
-            <h3>Saans Consultancy</h3>
+    <a href="/" class="side-logo"
+       aria-label="Saans Consulting - Home">
 
-            <button id="closeMenu" type="button" aria-label="Close navigation">
+        <img src="~/images/Logo.png"
+             asp-append-version="true"
+             alt="Saans Consulting" />
 
-                ✕
+    </a>
 
-            </button>
+    <button id="closeMenu"
+            type="button"
+            aria-label="Close navigation">
+        ✕
+    </button>
 
-        </div>
+</div>
 
         <nav>
 
@@ -290,10 +301,11 @@
         <div class="wrap">
             <div class="foot-grid">
                 <div>
-                    <div class="foot-brand">
-                        <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#C9A227" stroke-width="1.4" /><path d="M20 11 L23 18 L20 15 L17 18 Z" fill="#C9A227" /></svg>
-                        Saans Consultancy
-                    </div>
+                    <a href="/" class="footer-logo">
+    <img src="~/images/Logo.png"
+         asp-append-version="true"
+         alt="Saans Consulting" />
+</a>
                     <p style="max-width:260px; font-size:13px; margin-top:14px; color:#8a8069; line-height:1.6;">Licensing and statutory compliance for security, facility, and manpower agencies.</p>
                 </div>
                 <div class="foot-links">
@@ -323,7 +335,136 @@
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
+    <script>
+        /* =========================================================
+   SAANS PREMIUM 3D INTERACTIONS
+========================================================= */
 
+document.addEventListener("DOMContentLoaded", () => {
+
+    /* -----------------------------------------
+       LOGO 3D MOUSE TILT
+    ----------------------------------------- */
+
+    const brand = document.querySelector(".brand");
+    const logo = document.querySelector(".brand-logo");
+
+    const canHover = window.matchMedia(
+        "(hover: hover) and (pointer: fine)"
+    ).matches;
+
+    if (brand && logo && canHover) {
+
+        brand.addEventListener("mousemove", (e) => {
+
+            const rect = brand.getBoundingClientRect();
+
+            const x =
+                (e.clientX - rect.left) / rect.width;
+
+            const y =
+                (e.clientY - rect.top) / rect.height;
+
+            const rotateY =
+                (x - 0.5) * 8;
+
+            const rotateX =
+                (0.5 - y) * 6;
+
+            logo.style.transform = `
+                perspective(800px)
+                rotateX(${rotateX}deg)
+                rotateY(${rotateY}deg)
+                translateZ(16px)
+                scale(1.025)
+            `;
+        });
+
+
+        brand.addEventListener("mouseleave", () => {
+
+            logo.style.transform = `
+                perspective(800px)
+                rotateX(0deg)
+                rotateY(0deg)
+                translateZ(0)
+                scale(1)
+            `;
+        });
+
+    }
+
+
+    /* -----------------------------------------
+       FOOTER REVEAL
+    ----------------------------------------- */
+
+    const footer = document.querySelector("footer");
+
+    if (footer) {
+
+        const footerObserver =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            footer.classList.add(
+                                "footer-visible"
+                            );
+
+                            footerObserver.unobserve(
+                                footer
+                            );
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.12
+                }
+            );
+
+        footerObserver.observe(footer);
+    }
+
+
+    /* -----------------------------------------
+       NAVBAR DEPTH ON SCROLL
+    ----------------------------------------- */
+
+    const nav = document.getElementById("siteNav");
+
+    if (nav) {
+
+        const updateNavDepth = () => {
+
+            if (window.scrollY > 40) {
+
+                nav.style.transform =
+                    "translateZ(0)";
+
+            } else {
+
+                nav.style.transform =
+                    "translateZ(8px)";
+            }
+        };
+
+        updateNavDepth();
+
+        window.addEventListener(
+            "scroll",
+            updateNavDepth,
+            { passive: true }
+        );
+    }
+
+});
+    </script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
